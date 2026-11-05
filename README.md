@@ -1,6 +1,6 @@
 ## Hello! I'm ErBW_s
 
-You can call me baibaiwu (百百五), or bbw in short
+You can call me baibaiwu (百百五), or bb5 in short
 
 - 🌏️ Mother Tongue:   Chinese
 - 🌏️ Language:        English
