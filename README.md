@@ -6,7 +6,7 @@ You can call me baibaiwu (百百五), or bb5 in short
 - 🌏️ Language:        English
 - 🎯 Goal:            Trying to become a full stack developer
 - 🧐 Learning:        Qt, TypeScript
-- 📑 Website:         https://erbws.github.io
+- 📑 Website:         https://blogs.erbws.cn
 
 ## Keywords
 
